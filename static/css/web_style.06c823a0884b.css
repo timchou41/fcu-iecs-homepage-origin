@@ -100,13 +100,13 @@ nav .dropdown-item {
     padding: 8px 16px;
     font-weight: 400;
     font-size: 14px;
-    color: #777;
+    color: #555;
 }
 
 nav .dropdown-item:hover,
 nav .dropdown-item:active {
     background-color: #f8f9fa;
-    color: #777777;
+    color: #444;
 }
 
 nav #entw {
@@ -222,13 +222,13 @@ footer {
     padding: 0;
     position: relative;
     clear: both;
-    color: #a8b0b3;
+    color: #d9e0e3;
 }
 
 footer a {
     text-decoration: none;
     font-size: 13px;
-    color: #a8b0b3;
+    color: #d9e0e3;
 }
 
 footer li {
@@ -245,7 +245,7 @@ footer p {
     font-size: 13px;
     line-height: 26px;
     padding-bottom: 5px !important;
-    color: #a8b0b3;
+    color: #d9e0e3;
 }
 
 footer .social-icons li {
@@ -813,6 +813,7 @@ footer ul.social-icons {
     transform: scale(1.1);
 }
 
+.section-index-index .card-body h3,
 .section-index-index .card-body h4 {
     font-size: 20px;
 }
